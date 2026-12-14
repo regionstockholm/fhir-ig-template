@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   release:
-    uses: regionstockholm/fhir-ig-workflows/.github/workflows/prepare-release.yml@99de903a400dcbb2bc5a24f2390fd3696d31d824
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/prepare-release.yml@v1
