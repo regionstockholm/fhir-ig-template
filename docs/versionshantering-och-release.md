@@ -14,7 +14,14 @@ En IG utan egen profilversion får normalt IG:ns version. Om profiler versionsha
 
 ## FHIR-version och terminology server
 
-Skapa separata IG-repon för olika FHIR-basversioner om de kräver olika beroenden och FHIR-paket. Mallen använder R4 som standard. För en R5-IG ändrar du `tx-server` till `https://tx.fhir.org/r5` i `publish.yml`, `pr-qa.yml` och `release.yml`. Rätt terminology server behövs för att undvika felaktig terminologivalidering.
+Skapa separata IG-repon för olika FHIR-basversioner om de kräver olika beroenden och FHIR-paket. Mallen använder R4 som standard. För en R5-IG anger du `tx-server: https://tx.fhir.org/r5` i anropen i `publish.yml`, `pr-qa.yml` och `release.yml`. Rätt terminology server behövs för att undvika felaktig terminologivalidering.
+
+I `release.yml` anges det under `jobs.release.with`, exempelvis:
+
+```yaml
+with:
+  tx-server: https://tx.fhir.org/r5
+```
 
 ## Branchmodell
 
@@ -40,7 +47,7 @@ Tagga endast commits som är avsedda för release, vanligtvis på `main` eller e
 | Tagg `X.Y.Z` | Byggd GitHub Release med webb-ZIP och FHIR `.tgz` i IG-repot |
 | Manuell körning av release på branch | Workflow-artefakter, men ingen GitHub Release |
 
-Ingen av dessa körningar skriver automatiskt till `regionstockholm/pub`. Den taggade releasen är ett förberett paket som måste granskas och överföras separat.
+Ingen av dessa körningar skriver automatiskt till `regionstockholm/pub`. Release-stegen hanteras centralt i `regionstockholm/fhir-ig-workflows`; workflow-filen i IG-repot anger bara triggers och behörigheter. Den taggade releasen är ett förberett paket som måste granskas och överföras separat.
 
 ## Versionsformat och release-läge
 

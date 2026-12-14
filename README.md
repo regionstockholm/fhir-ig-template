@@ -30,7 +30,7 @@ The graphic profile reference in `ig.ini` currently points to the `main` branch 
 
 ## Workflows
 
-The files in `.github/workflows/` define triggers and permissions. They call reusable workflows or the setup action in `regionstockholm/fhir-ig-workflows` at `@v1`; that version must be published in the workflow repository before these calls can run.
+The files in `.github/workflows/` define triggers and permissions. Release preparation is implemented centrally in `regionstockholm/fhir-ig-workflows`; the local `release.yml` is only its caller. Other reusable workflows and setup actions are pinned to their published `@v1` version.
 
 | Workflow | Trigger | Result |
 |---|---|---|
@@ -40,7 +40,15 @@ The files in `.github/workflows/` define triggers and permissions. They call reu
 | `cleanup.yml` | Branch deleted | Removes that branch's build from `gh-pages`. |
 | `release.yml` | Version tag, or manual run | Builds and packages the IG in this repository. A tag creates a GitHub Release; a manual run creates workflow artifacts only. |
 
-The default terminology server is FHIR R4. If an IG targets R5, update `tx-server` in `publish.yml`, `pr-qa.yml`, and `release.yml` to `https://tx.fhir.org/r5`.
+The default terminology server is FHIR R4. If an IG targets R5, update `tx-server` in `publish.yml` and `pr-qa.yml`, and pass it to the release workflow:
+
+```yaml
+jobs:
+  release:
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/prepare-release.yml@<version-or-commit>
+    with:
+      tx-server: https://tx.fhir.org/r5
+```
 
 ## Release preparation and manual publication
 
