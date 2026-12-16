@@ -3,7 +3,7 @@ RegionStockholmFHIRIGTemplate : Validation Results
 
 err = 5, warn = 1, info = 5, broken links = 3
 IG Publisher Version: 3.0.4 Out of date - current version is 3.0.11
-Generated Wed Dec 16 15:15:13 UTC 2026. FHIR version 4.0.1 for regionstockholm.example.template#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/template)
+Generated Wed Dec 16 16:05:53 UTC 2026. FHIR version 4.0.1 for regionstockholm.example.template#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/template)
  Build Errors : 4 / 0 / 0
  /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template : 4 / 1 / 3
  /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1
