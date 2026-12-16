@@ -1,34 +1,34 @@
-# inera.core.template#2.3.0: Inera FHIR Implementation Guide Template(sv)
+# regionstockholm.example.template#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
 
 ## Pages
 
 * [Hem](sv/index.md)
 * [Nedladdningar](sv/downloads.md)
-* [Säkerhet och behörighet](sv/security.md)
-* [CapabilityStatement](sv/capabilitystatement.md)
-* [Inledning](sv/introduction.md)
 * [Förväntade svar](sv/expected-responses.md)
-* [Informationsunderlag](sv/information-basis.md)
-* [Testning och validering](sv/testing.md)
 * [Mappning till profiler](sv/mappings.md)
+* [Informationsunderlag](sv/information-basis.md)
+* [Om](sv/about.md)
 * [Användningsfall](sv/use-cases.md)
 * [Felhantering](sv/error-handling.md)
-* [Sammanfattning av artefakter](sv/artifacts.md)
-* [Roller och ansvar](sv/roles-and-responsibilities.md)
 * [Versionshistorik](sv/version-history.md)
-* [Om](sv/about.md)
+* [Inledning](sv/introduction.md)
+* [Roller och ansvar](sv/roles-and-responsibilities.md)
+* [CapabilityStatement](sv/capabilitystatement.md)
 * [REST-interaktioner och sökparametrar](sv/rest-interactions.md)
+* [Testning och validering](sv/testing.md)
+* [Säkerhet och behörighet](sv/security.md)
+* [Sammanfattning av artefakter](sv/artifacts.md)
 
 ## Resources
 
 ### Resource Profiles
 
-* [Inera Patient](sv/StructureDefinition-IneraPatient.md)
+* [Example Patient](sv/StructureDefinition-ExamplePatient.md)
 
 ### ImplementationGuides
 
-* [Inera FHIR Implementation Guide Template](sv/ImplementationGuide-inera.core.template.md)
+* [Region Stockholm FHIR Implementation Guide Template](sv/ImplementationGuide-regionstockholm.example.template.md)
 
 ### Examples
 
-* [IneraPatientExample (Patient)](sv/Patient-IneraPatientExample.md)
+* [ExamplePatientExample (Patient)](sv/Patient-ExamplePatientExample.md)

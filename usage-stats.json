@@ -1,14 +1,14 @@
 {
-  "package": "inera.core.template",
-  "version": "2.3.0",
+  "package": "regionstockholm.example.template",
+  "version": "0.1.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "SE",
   "extensions": [],
   "profiles": {
     "Patient": [
       {
-        "url": "https://fhir.inera.se/ig/template/StructureDefinition/IneraPatient",
-        "title": "Inera Patient"
+        "url": "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient",
+        "title": "Example Patient"
       }
     ]
   },

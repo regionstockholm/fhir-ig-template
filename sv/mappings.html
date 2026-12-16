@@ -3,7 +3,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
-    <title>Mappning till profiler - Inera FHIR Implementation Guide Template v2.3.0</title>
+    <title>Mappning till profiler - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -19,12 +19,13 @@
   	<link rel="stylesheet" href="assets/css/prism.css"/>
     <link rel="stylesheet" href="assets/css/liquid.css"/>
     <link rel="stylesheet" href="assets/css/project.css"/>
-  	<link rel="stylesheet" href="assets/css/inera.css"/>
-<link rel="icon" href="assets/images/inera-thumbnail.png" type="image/png"/>
-<link rel="shortcut icon" href="assets/images/inera-thumbnail.png"/>
+  	<link rel="stylesheet" href="assets/css/region-stockholm.css"/>
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"/>
+<link rel="shortcut icon" href="assets/images/favicon.svg"/>
 
 
     <script src="fhir-table-scripts.js" type="text/javascript"> </script>
+    <script src="fhir-publisher-scripts.js" type="text/javascript"> </script>
     <script src="assets/js/direction-management.js" type="text/javascript"> </script>
 
       <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -40,7 +41,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script src="assets/js/prism.js" type="text/javascript"></script>
 	  <script src="assets/js/prism-fhirpath.js" type="text/javascript"></script>
@@ -51,17 +52,17 @@
     <div id="segment-header" class="segment">    <!-- segment-header -->
       <div class="container">    <!-- container -->
 
-        <div id="inera-nav">
-  <a id="inera-logo" href="https://www.inera.se" data-no-external="true">
-    <img src="assets/images/inera-logo-header.svg" alt="Inera" height="50"/>
+        <div id="rs-nav">
+  <a id="rs-logo" href="https://www.regionstockholm.se" data-no-external="true">
+    <img src="assets/images/Region_Stockholm_vit_frizon.svg" alt="Region Stockholm" height="50"/>
   </a>
 </div>
 
 
         <div id="ig-status" data-fhir="generated">
-          <p><span style="font-size:12pt;font-weight:bold">Inera FHIR Implementation Guide Template</span>
+          <p><span style="font-size:12pt;font-weight:bold">Region Stockholm FHIR Implementation Guide Template</span>
             <br/>
-            <span style="display:inline-block;">2.3.0 - ci-build
+            <span style="display:inline-block;">0.1.0 - ci-build
 
 
 
@@ -122,7 +123,7 @@
     </ul>
   </li>
   <li><a href="artifacts.html">Artefakter</a></li>
-  <li><a rel="noopener" href="https://fhir.inera.se/" target="_blank">FHIR på Inera <span aria-hidden="true">↗</span></a></li>
+  <li><a rel="noopener" href="https://pub.regionstockholm.se/fhir/implementationguide/" target="_blank">FHIR Implementation Guides <span aria-hidden="true">↗</span></a></li>
 </ul>
 
             </div>    <!-- /.nav-collapse -->
@@ -159,7 +160,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-    <!-- ReleaseHeader --><p id="publish-box">Inera FHIR Implementation Guide Template - Lokal utvecklingsbygge (v2.3.0) byggt av FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. Se <a href="https://fhir.inera.se/ig/template/history.html">katalogen över publicerade versioner</a></p>  <!-- EndReleaseHeader -->
+    <!-- ReleaseHeader --><p id="publish-box">Region Stockholm FHIR Implementation Guide Template - Lokal utvecklingsbygge (v0.1.0) byggt av FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. Se <a href="https://pub.regionstockholm.se/fhir/implementationguide/template/history.html">katalogen över publicerade versioner</a></p>  <!-- EndReleaseHeader -->
   <h2>Mappning till profiler</h2>
   
 
@@ -181,7 +182,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#omfattade-delar" id="markdown-toc-omfattade-delar">Omfattade delar</a></li>
   <li><a href="#avvikelser-och-tillägg" id="markdown-toc-avvikelser-och-tillägg">Avvikelser och tillägg</a></li>
   <li><a href="#syfte-med-mappningarna" id="markdown-toc-syfte-med-mappningarna">Syfte med mappningarna</a></li>
-  <li><a href="#mappningstabeller" id="markdown-toc-mappningstabeller">Mappningstabeller</a></li>
+  <li><a href="#mappningstabeller" id="markdown-toc-mappningstabeller">Mappningstabeller</a>    <ul>
+      <li><a href="#modellens-namn--profilnamn" id="markdown-toc-modellens-namn--profilnamn">[Modellens namn] → [Profilnamn]</a></li>
+    </ul>
+  </li>
   <li><a href="#omappade-element" id="markdown-toc-omappade-element">Omappade element</a></li>
 </ul>
 
@@ -204,7 +208,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="syfte-med-mappningarna">Syfte med mappningarna</h3>
 
-<p><em>Förklara rollen för dessa mappningar. Exempel: "Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation."</em></p>
+<p><em>Förklara rollen för dessa mappningar. Exempel: “Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation.”</em></p>
 
 <hr/>
 
@@ -227,13 +231,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><em>[Elementnamn]</em></td>
       <td><em>1..1</em></td>
-      <td><em><a name="l440">​</a><a href="StructureDefinition-[Profil].html">Profil.element</a></em></td>
+      <td><em><a name="l451">​</a><a href="StructureDefinition-[Profil].html">Profil.element</a></em></td>
       <td><em>Noteringar om mappningen, t.ex. värdemängdsbegränsningar eller transformationsregler.</em></td>
     </tr>
     <tr>
       <td><em>[Elementnamn]</em></td>
       <td><em>0..*</em></td>
-      <td><em><a name="l460">​</a><a href="StructureDefinition-[Profil].html">Profil.element</a></em></td>
+      <td><em><a name="l471">​</a><a href="StructureDefinition-[Profil].html">Profil.element</a></em></td>
       <td>&nbsp;</td>
     </tr>
   </tbody>
@@ -291,11 +295,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-          IG &copy; 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.core.template#2.3.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG &copy; 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
+          Paket regionstockholm.example.template#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-12-08 12:53:00 +0000">
-    2026-12-08
+  <span title="2026-12-16 14:46:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

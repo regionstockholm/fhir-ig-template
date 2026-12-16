@@ -1,0 +1,45 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/template/Patient/ExamplePatientExample> a fhir:Patient ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "ExamplePatientExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: Patient ExamplePatientExample</b></p><a name=\"ExamplePatientExample\"> </a><a name=\"hcExamplePatientExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-ExamplePatient.html\">Example Patient</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org/identifier/patient-id#example-123)</p><hr/></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/identifier/patient-id" ] ;
+     fhir:Identifier.value [ fhir:value "example-123" ]
+  ] ;
+  fhir:Patient.name [
+     fhir:index 0 ;
+     fhir:HumanName.use [ fhir:value "official" ] ;
+     fhir:HumanName.family [ fhir:value "Example" ] ;
+     fhir:HumanName.given [
+       fhir:value "Alex" ;
+       fhir:index 0
+     ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "unknown"] ;
+  fhir:Patient.birthDate [ fhir:value "1980-01-01"^^xsd:date] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/template/Patient/ExamplePatientExample.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

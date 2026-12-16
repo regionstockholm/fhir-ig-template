@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Om - Inera FHIR Implementation Guide Template v2.3.0</title>
+    <title>Om - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -22,12 +22,13 @@
   	<link href="assets/css/prism.css" rel="stylesheet" />
     <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/inera.css" rel="stylesheet"/>
-<link rel="icon" type="image/png" href="assets/images/inera-thumbnail.png"/>
-<link rel="shortcut icon" href="assets/images/inera-thumbnail.png"/>
+  	<link href="assets/css/region-stockholm.css" rel="stylesheet"/>
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/>
+<link rel="shortcut icon" href="assets/images/favicon.svg"/>
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -43,7 +44,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -54,17 +55,17 @@
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
-        <div id="inera-nav">
-  <a id="inera-logo" data-no-external="true" href="https://www.inera.se">
-    <img height="50" alt="Inera" src="assets/images/inera-logo-header.svg"/>
+        <div id="rs-nav">
+  <a id="rs-logo" data-no-external="true" href="https://www.regionstockholm.se">
+    <img height="50" alt="Region Stockholm" src="assets/images/Region_Stockholm_vit_frizon.svg"/>
   </a>
 </div>
 
 
         <div id="ig-status" data-fhir="generated">
-          <p><span style="font-size:12pt;font-weight:bold">Inera FHIR Implementation Guide Template</span>
+          <p><span style="font-size:12pt;font-weight:bold">Region Stockholm FHIR Implementation Guide Template</span>
             <br/>
-            <span style="display:inline-block;">2.3.0 - ci-build
+            <span style="display:inline-block;">0.1.0 - ci-build
 
 
 
@@ -125,7 +126,7 @@
     </ul>
   </li>
   <li><a href="artifacts.html">Artefakter</a></li>
-  <li><a href="https://fhir.inera.se/" target="_blank" rel="noopener">FHIR på Inera <span aria-hidden="true">&#8599;</span></a></li>
+  <li><a href="https://pub.regionstockholm.se/fhir/implementationguide/" target="_blank" rel="noopener">FHIR Implementation Guides <span aria-hidden="true">&#8599;</span></a></li>
 </ul>
 
             </div>  <!-- /.nav-collapse -->
@@ -162,7 +163,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera FHIR Implementation Guide Template - Lokal utvecklingsbygge (v2.3.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Region Stockholm FHIR Implementation Guide Template - Lokal utvecklingsbygge (v0.1.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://pub.regionstockholm.se/fhir/implementationguide/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>Om</h2>
   
 
@@ -184,13 +185,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <h3 id="styrning-och-förvaltning">Styrning och förvaltning</h3>
 
-<p>FHIR-profiler förvaltas av Inera: <a href="https://github.com/inera-ab">Källkod</a>.</p>
+<p><em>Beskriv vem som ansvarar för innehållet i denna Implementation Guide, hur ändringsförslag hanteras och var den auktoritativa källkoden finns.</em></p>
 
-<p>En beskrivning av krav på följsamhet samt vägledning vid implementering av Ineras FHIR-IG:ar finns på <a href="https://fhir.inera.se/">Inera FHIR-landningssidan</a>.</p>
-
-<p>Landningssidan ger en översikt av krav på system som vill ansluta sig till Ineras tjänster via FHIR.</p>
-
-<p>Landningssidan erbjuder även stöd för utvecklare som vill förstå hur de arbetar med Ineras FHIR-standarder, inklusive en guide för att läsa en Implementation Guide och instruktioner för hur man använder FHIR-verktyg som valideringsuppsättning.</p>
+<p>Denna IG bygger på Region Stockholms <a href="https://github.com/regionstockholm/fhir-ig-template">FHIR IG-mall</a>. Ersätt eller komplettera denna text med kontaktvägar och förvaltningsinformation för den aktuella IG:n.</p>
 
 <hr />
 
@@ -221,11 +218,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.core.template#2.3.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
+          Paket regionstockholm.example.template#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-12-08 12:53:00 +0000">
-    2026-12-08
+  <span title="2026-12-16 14:46:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

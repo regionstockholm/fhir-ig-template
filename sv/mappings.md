@@ -1,4 +1,4 @@
-# Mappning till profiler - Inera FHIR Implementation Guide Template v2.3.0
+# Mappning till profiler - Region Stockholm FHIR Implementation Guide Template v0.1.0
 
 ## Mappning till profiler
 
@@ -20,7 +20,7 @@ Denna sida dokumenterar vilka delar av informationsunderlaget (se [Informationsu
 
 ### Syfte med mappningarna
 
-**Förklara rollen för dessa mappningar. Exempel: "Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation."**
+**Förklara rollen för dessa mappningar. Exempel: “Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation.”**
 
 -------
 

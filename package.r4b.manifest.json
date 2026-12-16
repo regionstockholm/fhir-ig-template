@@ -1,6 +1,6 @@
 {
-  "version" : "2.3.0",
-  "date" : "20261208125322",
+  "version" : "0.1.0",
+  "date" : "20261216144605",
   "notForPublication" : true,
-  "name" : "inera.core.template.r4b"
+  "name" : "regionstockholm.example.template.r4b"
 }

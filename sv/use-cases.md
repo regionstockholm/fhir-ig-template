@@ -1,4 +1,4 @@
-# Användningsfall - Inera FHIR Implementation Guide Template v2.3.0
+# Användningsfall - Region Stockholm FHIR Implementation Guide Template v0.1.0
 
 ## Användningsfall
 
@@ -6,7 +6,7 @@
 
 ### [Användningsfallets namn]
 
-**Beskriv användningsfallet. Exempel: "En vårdgivare behöver hämta en patients fasta kontakter för att avgöra vem som ska kontaktas vid en vårdhändelse."**
+**Beskriv användningsfallet. Exempel: “En vårdgivare behöver hämta en patients fasta kontakter för att avgöra vem som ska kontaktas vid en vårdhändelse.”**
 
 -------
 

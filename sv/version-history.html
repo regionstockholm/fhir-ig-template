@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Versionshistorik - Inera FHIR Implementation Guide Template v2.3.0</title>
+    <title>Versionshistorik - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -22,12 +22,13 @@
   	<link href="assets/css/prism.css" rel="stylesheet" />
     <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/inera.css" rel="stylesheet"/>
-<link rel="icon" type="image/png" href="assets/images/inera-thumbnail.png"/>
-<link rel="shortcut icon" href="assets/images/inera-thumbnail.png"/>
+  	<link href="assets/css/region-stockholm.css" rel="stylesheet"/>
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/>
+<link rel="shortcut icon" href="assets/images/favicon.svg"/>
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -43,7 +44,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -54,17 +55,17 @@
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
-        <div id="inera-nav">
-  <a id="inera-logo" data-no-external="true" href="https://www.inera.se">
-    <img height="50" alt="Inera" src="assets/images/inera-logo-header.svg"/>
+        <div id="rs-nav">
+  <a id="rs-logo" data-no-external="true" href="https://www.regionstockholm.se">
+    <img height="50" alt="Region Stockholm" src="assets/images/Region_Stockholm_vit_frizon.svg"/>
   </a>
 </div>
 
 
         <div id="ig-status" data-fhir="generated">
-          <p><span style="font-size:12pt;font-weight:bold">Inera FHIR Implementation Guide Template</span>
+          <p><span style="font-size:12pt;font-weight:bold">Region Stockholm FHIR Implementation Guide Template</span>
             <br/>
-            <span style="display:inline-block;">2.3.0 - ci-build
+            <span style="display:inline-block;">0.1.0 - ci-build
 
 
 
@@ -125,7 +126,7 @@
     </ul>
   </li>
   <li><a href="artifacts.html">Artefakter</a></li>
-  <li><a href="https://fhir.inera.se/" target="_blank" rel="noopener">FHIR på Inera <span aria-hidden="true">&#8599;</span></a></li>
+  <li><a href="https://pub.regionstockholm.se/fhir/implementationguide/" target="_blank" rel="noopener">FHIR Implementation Guides <span aria-hidden="true">&#8599;</span></a></li>
 </ul>
 
             </div>  <!-- /.nav-collapse -->
@@ -162,7 +163,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera FHIR Implementation Guide Template - Lokal utvecklingsbygge (v2.3.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Region Stockholm FHIR Implementation Guide Template - Lokal utvecklingsbygge (v0.1.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://pub.regionstockholm.se/fhir/implementationguide/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>Versionshistorik</h2>
   
 
@@ -179,170 +180,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#230--2026-10-20" id="markdown-toc-230--2026-10-20">[2.3.0] — 2026-10-20</a></li>
-  <li><a href="#222--2026-10-15" id="markdown-toc-222--2026-10-15">[2.2.2] — 2026-10-15</a></li>
-  <li><a href="#221--2026-08-27" id="markdown-toc-221--2026-08-27">[2.2.1] — 2026-08-27</a></li>
-  <li><a href="#220--2026-08-27" id="markdown-toc-220--2026-08-27">[2.2.0] — 2026-08-27</a></li>
-  <li><a href="#200--2026-06-25" id="markdown-toc-200--2026-06-25">[2.0.0] — 2026-06-25</a></li>
-  <li><a href="#101--2026-06-24" id="markdown-toc-101--2026-06-24">[1.0.1] — 2026-06-24</a></li>
-  <li><a href="#100--2026-06-24" id="markdown-toc-100--2026-06-24">[1.0.0] — 2026-06-24</a></li>
-  <li><a href="#010--2026-06-16" id="markdown-toc-010--2026-06-16">[0.1.0] — 2026-06-16</a></li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Den här sidan beskriver vad som har ändrats i varje version. Listan över alla publicerade versioner nås via länken i bannern överst på varje sida.</p>
+<p>Den här sidan beskriver vad som har ändrats i varje version. Lägg till en post för varje release:</p>
 
-<hr />
+<h3 id="xyz--åååå-mm-dd">[X.Y.Z] — ÅÅÅÅ-MM-DD</h3>
 
-<h3 id="230--2026-10-20">[2.3.0] — 2026-10-20</h3>
-
-<h4 id="features">Features</h4>
+<h4 id="ändringar">Ändringar</h4>
 
 <ul>
-  <li>Releaser publiceras med IG Publishers officiella publiceringsläge
-(<code class="language-plaintext highlighter-rouge">-go-publish</code>) till den gemensamma webbroten på fhir.inera.se.
-Publishern skriver versionshistoriken (<code class="language-plaintext highlighter-rouge">history.html</code> och
-<code class="language-plaintext highlighter-rouge">package-list.json</code>), paket- och publiceringsflödena och IG:ns post i
-FHIR:s IG-register, och sätter releasebannern på alla sidor, även i
-tidigare versioner</li>
-  <li>Ny workflow <code class="language-plaintext highlighter-rouge">release.yml</code>. Releasetaggar skrivs utan <code class="language-plaintext highlighter-rouge">v</code>, till exempel
-<code class="language-plaintext highlighter-rouge">2.3.0</code>. Manuella körningar publicerar till testwebbroten
-<code class="language-plaintext highlighter-rouge">inera-ab/fhir-portal-test</code></li>
-  <li><code class="language-plaintext highlighter-rouge">publication-request.json</code> beskriver varje release. Paket-id, version
-och sökväg fylls i från <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></li>
-  <li><code class="language-plaintext highlighter-rouge">package-list.json</code> finns inte längre i IG-repot. Den hålls av publishern
-i webbroten</li>
-  <li><code class="language-plaintext highlighter-rouge">publish.yml</code> bygger bara brancher</li>
-  <li>release-please är borttaget. Versionen räknas upp för hand i <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code>, med en post här och en <code class="language-plaintext highlighter-rouge">desc</code> i <code class="language-plaintext highlighter-rouge">publication-request.json</code></li>
-  <li>Workflowsen i <code class="language-plaintext highlighter-rouge">.github/workflows/</code> anropar de delade workflowsen i <code class="language-plaintext highlighter-rouge">Inera-AB/fhir-ig-workflows</code></li>
-</ul>
-
-<hr />
-
-<h3 id="222--2026-10-15">[2.2.2] — 2026-10-15</h3>
-
-<h4 id="bug-fixes">Bug Fixes</h4>
-
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">menu.xml</code> innehöll samma omslutande element (<code class="language-plaintext highlighter-rouge">#segment-navbar</code>,
-<code class="language-plaintext highlighter-rouge">#stripe</code>, <code class="language-plaintext highlighter-rouge">container</code> och <code class="language-plaintext highlighter-rouge">nav</code>) som templatet redan lägger runt menyn.
-Det gav dubbla id:n på varje sida och varningen <code class="language-plaintext highlighter-rouge">HTML_DUPLICATE_ID</code> i
-QA-rapporten. Filen innehåller nu bara <code class="language-plaintext highlighter-rouge">&lt;ul class="nav navbar-nav"&gt;</code></li>
-  <li>Varje sida i <code class="language-plaintext highlighter-rouge">input/pagecontent/</code> började med en egen <code class="language-plaintext highlighter-rouge"># Rubrik</code>, men
-templatet visar redan sidans titel som <code class="language-plaintext highlighter-rouge">&lt;h2&gt;</code>. IG Publisher 3.0 rapporterar
-det som ett fel, eftersom sidans första rubrik måste vara dess högsta nivå.
-Raden är borttagen; titeln styrs av <code class="language-plaintext highlighter-rouge">pages</code> i <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code></li>
-  <li>Övriga rubriker följer samma regel: versionerna i versionshistoriken är
-<code class="language-plaintext highlighter-rouge">###</code> och avsnitten <code class="language-plaintext highlighter-rouge">####</code>, och mallrubriken i <code class="language-plaintext highlighter-rouge">use-cases.md</code> är <code class="language-plaintext highlighter-rouge">###</code>
-i stället för <code class="language-plaintext highlighter-rouge">####</code>, så att ingen nivå hoppas över</li>
-</ul>
-
-<hr />
-
-<h3 id="221--2026-08-27">[2.2.1] — 2026-08-27</h3>
-
-<h4 id="bug-fixes-1">Bug Fixes</h4>
-
-<ul>
-  <li>Reservindexet som byggs när IG Publisher inte genererar <code class="language-plaintext highlighter-rouge">history.html</code>
-skrevs bara till <code class="language-plaintext highlighter-rouge">index.html</code>. Publishern stämplar in en länk till
-<code class="language-plaintext highlighter-rouge">&lt;canonical&gt;/history.html</code> på varje sida, så den länken gav 404 medan
-<code class="language-plaintext highlighter-rouge">&lt;canonical&gt;/</code> fungerade. Filen skrivs nu under båda namnen</li>
-</ul>
-
-<hr />
-
-<h3 id="220--2026-08-27">[2.2.0] — 2026-08-27</h3>
-
-<p>Version 2.1.0 sattes i <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> men släpptes aldrig — den fick
-ingen tagg och ingen changelog-post. Ändringarna därifrån ingår i den här
-releasen.</p>
-
-<h4 id="features-1">Features</h4>
-
-<ul>
-  <li>Byte till <code class="language-plaintext highlighter-rouge">fhir2.base.template</code>, HL7:s språkmedvetna bastemplate. Sidorna
-genereras under <code class="language-plaintext highlighter-rouge">output/sv/</code> med en omdirigering i roten, och template-
-texterna följer språkinställningen</li>
-  <li>Omstrukturerad meny: Hem, Inledning, Funktionellt, Implementering, Om och
-Artefakter, med nya sidor för användningsfall, roller och ansvar,
-REST-interaktioner, förväntade svar, felhantering, säkerhet och testning</li>
-  <li>Vägledande kommentarer för profilering inbäddade i exempelprofilen</li>
-  <li>QA-skriptet utbrutet till <code class="language-plaintext highlighter-rouge">.github/scripts/qa-comment.js</code> med en testsvit
-som körs vid varje push och pull request</li>
-</ul>
-
-<h4 id="bug-fixes-2">Bug Fixes</h4>
-
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">i18n-default-lang</code> ersätter det felstavade <code class="language-plaintext highlighter-rouge">i18n-default-language</code>, som
-publishern ignorerade tyst. Det var orsaken till att ett tidigare försök
-med fhir2 lade alla sidor under <code class="language-plaintext highlighter-rouge">/en</code> trots att svenska var konfigurerat</li>
-  <li>QA-kommentaren rapporterade noll fel och noll varningar för bygget som
-hade sex varningar. Siffrorna hämtas nu från publisherns egen summering i
-<code class="language-plaintext highlighter-rouge">build.log</code> och detaljerna från <code class="language-plaintext highlighter-rouge">output/qa.txt</code>; en trasig eller saknad
-källa redovisas öppet i stället för att visas som ett rent bygge</li>
-  <li><code class="language-plaintext highlighter-rouge">history.html</code> söks även i språkkatalogen, så releasesteget använder
-publisherns riktiga versionslista i stället för reservindexet</li>
-  <li>Nedladdningslänken pekar på canonical och paketet kopieras till IG-roten
-vid release</li>
-  <li>Platshållaren <code class="language-plaintext highlighter-rouge">&lt;namn&gt;</code> i <code class="language-plaintext highlighter-rouge">index.md</code> tolkades som ett HTML-element</li>
-</ul>
-
-<hr />
-
-<h3 id="200--2026-06-25">[2.0.0] — 2026-06-25</h3>
-
-<h4 id="features-2">Features</h4>
-
-<ul>
-  <li>Svenska sidtexter och menyrubriker i alla mallsidor</li>
-  <li>Återgång till <code class="language-plaintext highlighter-rouge">fhir.base.template</code> (eliminerar <code class="language-plaintext highlighter-rouge">/en</code>-routing och aktiv bugg i fhir2.base.template)</li>
-  <li><code class="language-plaintext highlighter-rouge">i18n-default-language: sv</code> konfigurerat</li>
-</ul>
-
-<hr />
-
-<h3 id="101--2026-06-24">[1.0.1] — 2026-06-24</h3>
-
-<h4 id="bug-fixes-3">Bug Fixes</h4>
-
-<ul>
-  <li>Read IG metadata from build output instead of sushi-config.yaml</li>
-  <li>Fix <code class="language-plaintext highlighter-rouge">is_release</code> flag in fhir-portal dispatch to use tag ref check</li>
-  <li>Align dispatch payload fields with fhir-portal registry workflow</li>
-</ul>
-
-<hr />
-
-<h3 id="100--2026-06-24">[1.0.0] — 2026-06-24</h3>
-
-<h4 id="features-3">Features</h4>
-
-<ul>
-  <li>Multi-branch CI: <code class="language-plaintext highlighter-rouge">develop</code>, <code class="language-plaintext highlighter-rouge">feature/**</code> and <code class="language-plaintext highlighter-rouge">support/&lt;M&gt;.x</code> branches each build and deploy to their own subdirectory</li>
-  <li>fhir-portal integration: optionally push built IG to <code class="language-plaintext highlighter-rouge">inera-ab/fhir-portal</code> and notify index rebuild via <code class="language-plaintext highlighter-rouge">repository_dispatch</code></li>
-  <li>QA report posted as PR comment by <code class="language-plaintext highlighter-rouge">pr-qa.yml</code></li>
-  <li><code class="language-plaintext highlighter-rouge">cleanup.yml</code> removes build directories for deleted branches</li>
-  <li><code class="language-plaintext highlighter-rouge">release-please.yml</code> for automated version bumping and changelog (manual trigger)</li>
-  <li>WCAG 2.1 AA accessibility fixes in <code class="language-plaintext highlighter-rouge">inera.css</code></li>
-</ul>
-
-<hr />
-
-<h3 id="010--2026-06-16">[0.1.0] — 2026-06-16</h3>
-
-<h4 id="features-4">Features</h4>
-
-<ul>
-  <li>Initial IG template structure with Inera branding</li>
-  <li><code class="language-plaintext highlighter-rouge">IneraPatient</code> example profile with personnummer identifier slice</li>
-  <li>Navigation pages: Workflow, Logical Models, Mappings, Examples, Terminology, Downloads</li>
-  <li>GitHub Actions for SUSHI validation, full IG Publisher build, and GitHub Pages deployment</li>
-  <li>ig-registry integration via <code class="language-plaintext highlighter-rouge">package-list.json</code></li>
-  <li>WCAG 2.1 AA-compliant CSS</li>
+  <li>Beskriv ändringen och eventuell påverkan på implementatörer.</li>
 </ul>
 
 
@@ -370,11 +218,11 @@ vid release</li>
 
 
 
-          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.core.template#2.3.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
+          Paket regionstockholm.example.template#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-12-08 12:53:00 +0000">
-    2026-12-08
+  <span title="2026-12-16 14:46:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

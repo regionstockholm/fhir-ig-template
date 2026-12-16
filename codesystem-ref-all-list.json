@@ -1,29 +1,5 @@
 {
   "codeSystems" : [{
-    "url" : "http://hl7.org/fhir/address-type",
-    "version" : "4.0.1",
-    "status" : "active",
-    "name" : "AddressType",
-    "title" : "AddressType",
-    "description" : "The type of an address (physical / postal).",
-    "oids" : ["2.16.840.1.113883.4.642.4.70"],
-    "uses" : {
-    },
-    "http://hl7.org/fhir/R4/valueset-address-type.html" : "AddressType"
-  },
-  {
-    "url" : "http://hl7.org/fhir/address-use",
-    "version" : "4.0.1",
-    "status" : "active",
-    "name" : "AddressUse",
-    "title" : "AddressUse",
-    "description" : "The use of an address.",
-    "oids" : ["2.16.840.1.113883.4.642.4.68"],
-    "uses" : {
-    },
-    "http://hl7.org/fhir/R4/valueset-address-use.html" : "AddressUse"
-  },
-  {
     "url" : "http://hl7.org/fhir/administrative-gender",
     "version" : "4.0.1",
     "status" : "active",
@@ -34,18 +10,6 @@
     "uses" : {
     },
     "http://hl7.org/fhir/R4/valueset-administrative-gender.html" : "AdministrativeGender"
-  },
-  {
-    "url" : "http://hl7.org/fhir/identifier-use",
-    "version" : "4.0.1",
-    "status" : "active",
-    "name" : "IdentifierUse",
-    "title" : "IdentifierUse",
-    "description" : "Identifies the purpose for this identifier, if known .",
-    "oids" : ["2.16.840.1.113883.4.642.4.58"],
-    "uses" : {
-    },
-    "http://hl7.org/fhir/R4/valueset-identifier-use.html" : "IdentifierUse"
   },
   {
     "url" : "http://hl7.org/fhir/link-type",
@@ -82,18 +46,6 @@
     "uses" : {
     },
     "http://hl7.org/fhir/R4/valueset-patient-contactrelationship.html" : "Patient Contact Relationship "
-  },
-  {
-    "url" : "http://terminology.hl7.org/CodeSystem/v2-0203",
-    "version" : "5.0.0",
-    "status" : "active",
-    "name" : "IdentifierType",
-    "title" : "identifierType",
-    "description" : "HL7-defined code system of concepts specifying type of identifier. Used in HL7 Version 2.x messaging data types CX, PLN, PPN, XCN and XON.",
-    "oids" : ["2.16.840.1.113883.18.108"],
-    "uses" : {
-    },
-    "http://hl7.org/fhir/R4/valueset-identifier-type.html" : "IdentifierType"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",

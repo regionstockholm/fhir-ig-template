@@ -12,12 +12,12 @@ window.artifactsTableData = {
       "headingsNone":  "Inga"
     },
     "groupDescriptions": {
-      "-str-profile": "<p>Dessa definierar begränsningar på FHIR-resurser för system som följer denna implementationsguide.</p>\n"
-      ,"-ex-example": "<p>Detta är exempelinstanser som visar hur data som produceras och konsumeras av system som följer denna implementationsguide kan se ut.</p>\n"
+      "-str-profile": "Dessa definierar begränsningar på FHIR-resurser för system som följer denna implementationsguide."
+      ,"-ex-example": "Detta är exempelinstanser som visar hur data som produceras och konsumeras av system som följer denna implementationsguide kan se ut."
     },
     "rows": [
-      { "p":1, "gid":"-str-profile", "g":"Strukturer: Resursprofiler", "n":"Inera Patient", "i":"IneraPatient", "t":"StructureDefinition", "u":"StructureDefinition-IneraPatient.html", "r":"StructureDefinition/IneraPatient", "d":"<p>A template patient profile demonstrating Inera's FHIR profiling conventions.\nAuthors should replace this description with the clinical purpose and scope of the profile.</p>" },
-      { "p":2, "gid":"-ex-example", "g":"Exempel: Exempelinstanser", "n":"Inera Patient Example", "i":"IneraPatientExample", "t":"Patient", "u":"Patient-IneraPatientExample.html", "r":"Patient/IneraPatientExample", "d":"<p>A minimal example of a patient conforming to the IneraPatient profile.</p>" }
+      { "p":1, "gid":"-str-profile", "g":"Strukturer: Resursprofiler", "n":"Example Patient", "i":"ExamplePatient", "t":"StructureDefinition", "u":"StructureDefinition-ExamplePatient.html", "r":"StructureDefinition/ExamplePatient", "d":"" },
+      { "p":2, "gid":"-ex-example", "g":"Exempel: Exempelinstanser", "n":"Example Patient", "i":"ExamplePatientExample", "t":"Patient", "u":"Patient-ExamplePatientExample.html", "r":"Patient/ExamplePatientExample", "d":"" }
     ]
   }
 };

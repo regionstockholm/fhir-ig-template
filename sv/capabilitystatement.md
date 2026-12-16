@@ -1,4 +1,4 @@
-# CapabilityStatement - Inera FHIR Implementation Guide Template v2.3.0
+# CapabilityStatement - Region Stockholm FHIR Implementation Guide Template v0.1.0
 
 ## CapabilityStatement
 

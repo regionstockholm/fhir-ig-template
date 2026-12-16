@@ -6,7 +6,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Hem - Inera FHIR Implementation Guide Template v2.3.0</title>
+    <title>Hem - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -22,12 +22,13 @@
   	<link href="assets/css/prism.css" rel="stylesheet" />
     <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/inera.css" rel="stylesheet"/>
-<link rel="icon" type="image/png" href="assets/images/inera-thumbnail.png"/>
-<link rel="shortcut icon" href="assets/images/inera-thumbnail.png"/>
+  	<link href="assets/css/region-stockholm.css" rel="stylesheet"/>
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/>
+<link rel="shortcut icon" href="assets/images/favicon.svg"/>
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -43,7 +44,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -54,17 +55,17 @@
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
-        <div id="inera-nav">
-  <a id="inera-logo" data-no-external="true" href="https://www.inera.se">
-    <img height="50" alt="Inera" src="assets/images/inera-logo-header.svg"/>
+        <div id="rs-nav">
+  <a id="rs-logo" data-no-external="true" href="https://www.regionstockholm.se">
+    <img height="50" alt="Region Stockholm" src="assets/images/Region_Stockholm_vit_frizon.svg"/>
   </a>
 </div>
 
 
         <div id="ig-status" data-fhir="generated">
-          <p><span style="font-size:12pt;font-weight:bold">Inera FHIR Implementation Guide Template</span>
+          <p><span style="font-size:12pt;font-weight:bold">Region Stockholm FHIR Implementation Guide Template</span>
             <br/>
-            <span style="display:inline-block;">2.3.0 - ci-build
+            <span style="display:inline-block;">0.1.0 - ci-build
 
 
 
@@ -125,7 +126,7 @@
     </ul>
   </li>
   <li><a href="artifacts.html">Artefakter</a></li>
-  <li><a href="https://fhir.inera.se/" target="_blank" rel="noopener">FHIR på Inera <span aria-hidden="true">&#8599;</span></a></li>
+  <li><a href="https://pub.regionstockholm.se/fhir/implementationguide/" target="_blank" rel="noopener">FHIR Implementation Guides <span aria-hidden="true">&#8599;</span></a></li>
 </ul>
 
             </div>  <!-- /.nav-collapse -->
@@ -162,7 +163,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">Inera FHIR Implementation Guide Template - Lokal utvecklingsbygge (v2.3.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://fhir.inera.se/ig/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">Region Stockholm FHIR Implementation Guide Template - Lokal utvecklingsbygge (v0.1.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://pub.regionstockholm.se/fhir/implementationguide/template/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
   <h2>Hem</h2>
   
 
@@ -172,15 +173,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <table class="colsd" data-fhir="generated">
 
     <tr>
-      <td colspan="4"><i>Officiell URL</i>: <span class="copy-text">https://fhir.inera.se/ig/template/ImplementationGuide/inera.core.template<button title="Klicka för att kopiera URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/template/ImplementationGuide/inera.core.template"/></span>
+      <td colspan="4"><i>Officiell URL</i>: <span class="copy-text">https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template<button title="Klicka för att kopiera URL" class="btn-copy" data-clipboard-text="https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">2.3.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://fhir.inera.se/ig/template/ImplementationGuide/inera.core.template|2.3.0"/></span>
+      <span class="copy-text">0.1.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template|0.1.0"/></span>
       </td>
       <td style="text-align: right;border-left-style: hidden" title="Aktivera detta för att se ändringar sedan den senaste officiella versionen">
         <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Markera textändringar?</label>
   
-        <input style="margin:0" type="checkbox" id="showChanges" onchange="toggleChanges()"/>
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
   
       </span>
       </td>
@@ -200,7 +201,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           
 
             per 
-2026-12-08
+2026-12-16
 
           
         
@@ -208,7 +209,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-      <td><i>Beräkningsbart namn</i>: <span style="font-family: monospace;">IneraCoreTemplate</span></td>
+      <td><i>Beräkningsbart namn</i>: <span style="font-family: monospace;">RegionStockholmFHIRIGTemplate</span></td>
     </tr>
 
 
@@ -243,9 +244,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <h3 id="domännamn">[Domännamn]</h3>
 
-<p><em>Ange ett namn som ringar in det avgränsade område som denna IG realiserar, t.ex. "Fasta kontakter" eller "Öppenvårdsemiss".</em></p>
+<p><em>Ange ett namn som ringar in det avgränsade område som denna IG realiserar, t.ex. “Fasta kontakter” eller “Öppenvårdsemiss”.</em></p>
 
-<p><em>Välj ett kort, stabilt och beskrivande namn som speglar informationsmängden eller API:ets syfte, snarare än projekt-, organisations- eller versionsnamn. Domännamnet (canonical URL) ska ligga under en långsiktigt förvaltad Inera-domän, <code class="language-plaintext highlighter-rouge">https://fhir.inera.se/ig/&lt;namn&gt;</code>, och ska inte innehålla versionsnummer eftersom versioner hanteras i FHIR-paketet och Implementation Guidens metadata. Använd samma namn konsekvent i paketnamn, repository, canonical URL och dokumentation för att underlätta identifiering och återanvändning."</em></p>
+<p><em>Välj ett kort, stabilt och beskrivande namn som speglar informationsmängden eller API:ets syfte, snarare än projekt-, organisations- eller versionsnamn. Bestäm canonical-URL:en tillsammans med den som förvaltar publiceringen. För publicering via Region Stockholms <code class="language-plaintext highlighter-rouge">pub</code>-repo används normalt <code class="language-plaintext highlighter-rouge">https://pub.regionstockholm.se/fhir/implementationguide/&lt;namn&gt;</code>. Canonical-URL:en ska inte innehålla versionsnummer. Använd samma namn i paket-id, repository, canonical-URL och dokumentation där det är lämpligt.</em></p>
 
 <hr />
 
@@ -257,7 +258,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="syfte">Syfte</h3>
 
-<p><em>Beskriv målet med denna IG. Förklara vilket problem den löser och hur den passar in i det bredare Inera- och e-hälsolandskapet. Hänvisa till nationella eller regionala program, standarder eller mandat som motiverat arbetet.</em></p>
+<p><em>Beskriv målet med denna IG, vilket problem den löser och hur den passar in i det regionala eller nationella sammanhanget. Hänvisa till relevanta program, standarder eller mandat.</em></p>
 
 <hr />
 
@@ -268,7 +269,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="terminologi">Terminologi</h3>
 
-<p>På <a href="https://www.inera.se/tjanster/alla-tjanster-a-o/terminologitjanst-for-nationell-e-halsa/">Inera Terminologitjänst</a> finns alla refererade kodsystem och värdemängder som utvecklats av Inera.</p>
+<p><em>Beskriv terminologikällorna som används, hur de förvaltas och var kodsystem och värdemängder kan hämtas.</em></p>
 
 <hr />
 
@@ -280,7 +281,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="dokumentation">Dokumentation</h3>
 
-<p>Mer information om FHIR på Inera  finns <a href="https://fhir.inera.se/">här</a>. FHIR på Inera är en del av RIVTA – referensarkitekturen för svensk hälso- och sjukvård.</p>
+<p><em>Länka till relevant FHIR-dokumentation och till de standarder eller styrande dokument som denna IG följer.</em></p>
 
 <p>Information om hur denna IG förvaltas finns under <a href="about.html">Om</a>.</p>
 
@@ -317,11 +318,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.inera.se">Inera AB</a>.  
-          Paket inera.core.template#2.3.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
+          Paket regionstockholm.example.template#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-12-08 12:53:00 +0000">
-    2026-12-08
+  <span title="2026-12-16 14:46:00 +0000">
+    2026-12-16
   </span>
 
           <br/>

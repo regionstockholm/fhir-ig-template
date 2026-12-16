@@ -1,4 +1,4 @@
-# Roller och ansvar - Inera FHIR Implementation Guide Template v2.3.0
+# Roller och ansvar - Region Stockholm FHIR Implementation Guide Template v0.1.0
 
 ## Roller och ansvar
 
@@ -13,8 +13,8 @@
 
 | | |
 | :--- | :--- |
-| **[Rollens namn]** | **Ange förväntningen, t.ex. "SHALL kunna producera en [Resurs] som uppfyller [Profil]."** |
-| **[Rollens namn]** | **Ange förväntningen, t.ex. "SHALL kunna konsumera och bearbeta en [Resurs] som uppfyller [Profil]."** |
+| **[Rollens namn]** | **Ange förväntningen, t.ex. “SHALL kunna producera en [Resurs] som uppfyller [Profil].”** |
+| **[Rollens namn]** | **Ange förväntningen, t.ex. “SHALL kunna konsumera och bearbeta en [Resurs] som uppfyller [Profil].”** |
 
 Fr.o.m. FHIR R5 kan `CapabilityStatement` uttrycka denna typ av förväntningar formellt via elementet `obligations`. Om denna IG definierar formella CapabilityStatements, se [CapabilityStatement](capabilitystatement.md) under Implementering.
 
@@ -22,5 +22,5 @@ Fr.o.m. FHIR R5 kan `CapabilityStatement` uttrycka denna typ av förväntningar 
 
 -------
 
-> **Vägledning för författare:** Referera till relevanta nationella föreskrifter eller RIVTA-tjänstekontrakt där det är tillämpligt.
+> **Vägledning för författare:** Referera till relevanta regionala och nationella föreskrifter, avtal och tjänstekontrakt där det är tillämpligt.
 

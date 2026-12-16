@@ -1,14 +1,14 @@
 [{
-  "id" : "inera.core.template",
+  "id" : "regionstockholm.example.template",
   "type" : "ImplementationGuide",
-  "url" : "https://fhir.inera.se/ig/template/ImplementationGuide/inera.core.template",
-  "version" : "2.3.0",
-  "name" : "IneraCoreTemplate"
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template",
+  "version" : "0.1.0",
+  "name" : "RegionStockholmFHIRIGTemplate"
 },
 {
-  "id" : "IneraPatient",
+  "id" : "ExamplePatient",
   "type" : "StructureDefinition",
-  "url" : "https://fhir.inera.se/ig/template/StructureDefinition/IneraPatient",
-  "version" : "2.3.0",
-  "name" : "IneraPatient"
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient",
+  "version" : "0.1.0",
+  "name" : "ExamplePatient"
 }]
