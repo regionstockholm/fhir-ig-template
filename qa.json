@@ -6,8 +6,8 @@
   "status" : "draft",
   "package-id" : "regionstockholm.example.template",
   "ig-ver" : "0.1.0",
-  "date" : "Wed, 16 Dec, 2026 14:46:05 +0000",
-  "dateISO8601" : "2026-12-16T14:46:05+00:00",
+  "date" : "Wed, 16 Dec, 2026 15:14:23 +0000",
+  "dateISO8601" : "2026-12-16T15:14:23+00:00",
   "errs" : 5,
   "warnings" : 1,
   "hints" : 5,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 4,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 628406808
+  "maxMemory" : 788028848
 }
