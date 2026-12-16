@@ -78,9 +78,37 @@ The workflow checks the tag and release metadata, builds the IG, and creates a G
 - `<package-id>-<version>.tgz`, the FHIR package; and
 - the resolved `publication-request.json`.
 
-For `milestone`, the ZIP contains both the version directory and a copy at the IG root; for `working`, it contains only the version directory. Download the ZIP, review its contents, and unpack it at the root of a checkout of `regionstockholm/pub`. Commit the changes there, or coordinate with that repository's maintainers if you do not have write access.
+### What is in the publication ZIP?
 
-This manual handoff only adds the generated static files. It does **not** generate or update a version-history `package-list.json`, `history.html`, a catalog entry, or external FHIR registry records. Those publication tasks need to be agreed and implemented separately. The longer-term goal is to automate the handoff/publication to `pub` once the required repository ownership and access are arranged.
+The ZIP contains the generated website files, not a second set of source files. Its structure depends on `mode`:
+
+- **`milestone`** includes the release in a version directory and another copy in the IG's root directory. The root copy is intended to show the current release; the versioned copy lets readers return to that specific release later.
+- **`working`** includes only the version directory, so it does not replace the current release in the IG root. This can be used for a release candidate or an older support version.
+
+For example, after publishing `1.0.0` and then `1.1.0` as milestones, the files in `pub` could look like this:
+
+```text
+docs/fhir/implementationguide/example/
+├── index.html       # Current release, 1.1.0
+├── 1.0.0/           # Earlier release
+└── 1.1.0/           # Versioned copy of the current release
+```
+
+Each ZIP contains only its own release, not every earlier release. Older version directories remain available only if they are kept in `pub` and served by the website. A `working` release would add its version directory without changing the root copy.
+
+### Transfer the files to `pub`
+
+Download and review `<package-id>-<version>-publication.zip`, then unpack it at the root of a checkout (local copy) of `regionstockholm/pub`. Transfer the complete ZIP contents: for a milestone this includes both copies. Keep earlier version directories if they should remain available, and review overwritten files and the Git changes before submitting them. Unpacking does not remove obsolete files automatically.
+
+The separate `.tgz` is a FHIR package, and `publication-request.json` describes the release; neither is the publication ZIP to unpack. Commit and submit the changes through the `pub` review process, or coordinate with its maintainers if you do not have write access.
+
+### Change history and version lists
+
+Edit `input/pagecontent/version-history.md` in the IG repository to describe the changes in each release. It becomes the `version-history.html` page in the built IG and travels with the generated website. For a website that only needs to show the current guide and explain its changes, this page may be sufficient without a separate version list.
+
+The manual handoff does **not** generate or update `package-list.json` (a machine-readable version list) or `history.html` (a separate page for navigating versions). These are different from the authored `version-history.html` page. Version directories may still be accessible without them, but readers need links or the addresses to find them. Agree separately on version-list, catalog, and external FHIR registry requirements; other publication processes may have their own requirements.
+
+The longer-term goal is to automate the handoff/publication to `pub` once the required repository ownership and access are arranged.
 
 ## Development in GitHub Codespaces
 
