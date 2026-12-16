@@ -2,6 +2,8 @@
 
 This GitHub template provides a starting point for Region Stockholm FHIR Implementation Guides. It includes a sample FSH profile and instance, Swedish authoring pages, a Region Stockholm graphic profile, and GitHub Actions for validation, QA, branch builds, and release preparation.
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/regionstockholm/fhir-ig-template)
+
 ## Repositories and responsibilities
 
 | Repository | Responsibility |
@@ -23,6 +25,7 @@ Creating a repository from this template copies its files once. Later template c
 6. Confirm the GitHub Actions workflow permissions allow repository contents to be written. Branch builds deploy to the IG repository's `gh-pages` branch.
 7. Enable GitHub Pages from `gh-pages` at the repository root after the first successful branch build.
 8. Create a `develop` branch from `main` if using the recommended feature-branch workflow.
+9. Update the Codespaces badge link in this README to point to the new repository.
 
 The template's current example identity (`regionstockholm.example.template`) and canonical URL are placeholders for the template itself. Give each new IG its own package id, canonical URL, display name, repository links, and content before publishing.
 
@@ -79,6 +82,12 @@ For `milestone`, the ZIP contains both the version directory and a copy at the I
 
 This manual handoff only adds the generated static files. It does **not** generate or update a version-history `package-list.json`, `history.html`, a catalog entry, or external FHIR registry records. Those publication tasks need to be agreed and implemented separately. The longer-term goal is to automate the handoff/publication to `pub` once the required repository ownership and access are arranged.
 
+## Development in GitHub Codespaces
+
+Select **Open in GitHub Codespaces** above to open this repository in a browser-based VS Code environment. The dev container automatically installs HL7's FHIR Shorthand extension, providing syntax highlighting and other editor support for `.fsh` files. In a repository created from this template, you can also select **Code → Codespaces → Create codespace on main**.
+
+The extension supports authoring; building the IG still requires the tools and steps below.
+
 ## Local development
 
 Prerequisites: Git, Node.js 20+, Java 17+, Ruby, and Jekyll.
@@ -99,6 +108,7 @@ The rendered IG is in `output/`. Generated files and the publisher cache are ign
 ## Repository structure
 
 ```text
+.devcontainer/             Codespaces configuration and FSH editor extension
 .github/
   ISSUE_TEMPLATE/          Issue forms for defects and change proposals
   workflows/               Triggers and calls to shared workflows
