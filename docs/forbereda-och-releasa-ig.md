@@ -27,7 +27,7 @@ En ändring i själva mallen kopieras inte automatiskt till redan skapade IG-rep
 9. Slå på GitHub Actions skrivbehörighet för repot och aktivera GitHub Pages från `gh-pages` / `(root)` efter första lyckade branchbygget.
 10. Skapa branchen `develop` från `main` om ni följer den rekommenderade branchmodellen.
 
-Anropen till delade workflows använder en fullständig commit-SHA så att en testad workflow-version kan användas utan att flytta en release-tagg. Uppdatera SHA:n först när motsvarande ändring i `regionstockholm/fhir-ig-workflows` har testats. Den grafiska profilen pekar i nuläget på `main`; byt till en versionsreferens när en sådan finns.
+Anropen till delade workflows använder den rörliga major-taggen `@v1`, som pekar på den senaste testade patchversionen. Taggen flyttas först efter att workflow-ändringen har testats. Den grafiska profilen pekar i nuläget på `main`; byt till en versionsreferens när en sådan finns.
 
 ## Vardagligt arbetsflöde
 

@@ -29,7 +29,7 @@ Creating a repository from this template copies its files once. Later template c
 
 The template's current example identity (`regionstockholm.example.template`) and canonical URL are placeholders for the template itself. Give each new IG its own package id, canonical URL, display name, repository links, and content before publishing.
 
-The graphic profile reference in `ig.ini` currently points to the `main` branch of `fhir-graphic-profile`. Use a release tag once that repository provides a versioned release. Reusable workflow calls are pinned to an immutable, tested commit so a fix can be exercised without moving a release tag.
+The graphic profile reference in `ig.ini` currently points to the `main` branch of `fhir-graphic-profile`. Use a release tag once that repository provides a versioned release. Shared workflows use the tested major tag `@v1`, which advances only after a patch release has been verified.
 
 ## Work from GitHub without installing SUSHI
 
@@ -37,7 +37,7 @@ You can author in the GitHub web editor or Codespaces and let GitHub Actions bui
 
 ## Workflows
 
-The files in `.github/workflows/` define triggers and permissions. Release preparation is implemented centrally in `regionstockholm/fhir-ig-workflows`; the local `release.yml` is only its caller. Reusable workflow calls use a full commit SHA; update the pin only after the shared workflow change has been tested.
+The files in `.github/workflows/` define triggers and permissions. Release preparation is implemented centrally in `regionstockholm/fhir-ig-workflows`; the local `release.yml` is only its caller. Reusable workflow calls use `@v1`; that major tag points to the latest tested `v1.x.y` release.
 
 | Workflow | Trigger | Result |
 |---|---|---|

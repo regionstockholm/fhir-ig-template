@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   validate:
-    uses: regionstockholm/fhir-ig-workflows/.github/workflows/validate.yml@0bdb97b77b782ba292c9588a24e1085d9b927e37
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/validate.yml@v1
     with:
       sushi-version: '3.21.1'
