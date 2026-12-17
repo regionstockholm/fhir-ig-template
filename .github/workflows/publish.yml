@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   build:
-    uses: regionstockholm/fhir-ig-workflows/.github/workflows/build.yml@v1
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/build.yml@0bdb97b77b782ba292c9588a24e1085d9b927e37
     with:
       tx-server: https://tx.fhir.org/r4
+      publisher-version: '3.0.11'

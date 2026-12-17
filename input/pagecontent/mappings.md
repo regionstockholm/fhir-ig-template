@@ -28,8 +28,8 @@ Denna sida dokumenterar vilka delar av informationsunderlaget (se [Informationsu
 
 | Modellelement | Kard. | FHIR-profilelement | Noteringar |
 |----------------|-------|--------------------|------------|
-| *[Elementnamn]* | *1..1* | *[Profil.element](StructureDefinition-[Profil].html)* | *Noteringar om mappningen, t.ex. värdemängdsbegränsningar eller transformationsregler.* |
-| *[Elementnamn]* | *0..\** | *[Profil.element](StructureDefinition-[Profil].html)* | |
+| *[Elementnamn]* | *1..1* | *[Profil.element]* | *Noteringar om mappningen, t.ex. värdemängdsbegränsningar eller transformationsregler.* |
+| *[Elementnamn]* | *0..\** | *[Profil.element]* | |
 
 ---
 

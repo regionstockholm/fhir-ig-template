@@ -29,11 +29,15 @@ Creating a repository from this template copies its files once. Later template c
 
 The template's current example identity (`regionstockholm.example.template`) and canonical URL are placeholders for the template itself. Give each new IG its own package id, canonical URL, display name, repository links, and content before publishing.
 
-The graphic profile reference in `ig.ini` currently points to the `main` branch of `fhir-graphic-profile`. Use a release tag once that repository provides a versioned release.
+The graphic profile reference in `ig.ini` currently points to the `main` branch of `fhir-graphic-profile`. Use a release tag once that repository provides a versioned release. Reusable workflow calls are pinned to an immutable, tested commit so a fix can be exercised without moving a release tag.
+
+## Work from GitHub without installing SUSHI
+
+You can author in the GitHub web editor or Codespaces and let GitHub Actions build and validate the IG. Push a branch to run SUSHI validation and the branch build; open a pull request to run the full IG Publisher QA with FHIR R4 terminology validation. No local SUSHI, Java, or Ruby installation is required for this workflow. The local development instructions below are optional.
 
 ## Workflows
 
-The files in `.github/workflows/` define triggers and permissions. Release preparation is implemented centrally in `regionstockholm/fhir-ig-workflows`; the local `release.yml` is only its caller. Other reusable workflows and setup actions are pinned to their published `@v1` version.
+The files in `.github/workflows/` define triggers and permissions. Release preparation is implemented centrally in `regionstockholm/fhir-ig-workflows`; the local `release.yml` is only its caller. Reusable workflow calls use a full commit SHA; update the pin only after the shared workflow change has been tested.
 
 | Workflow | Trigger | Result |
 |---|---|---|
@@ -114,7 +118,7 @@ The longer-term goal is to automate the handoff/publication to `pub` once the re
 
 Select **Open in GitHub Codespaces** above to open this repository in a browser-based VS Code environment. The dev container automatically installs HL7's FHIR Shorthand extension, providing syntax highlighting and other editor support for `.fsh` files. In a repository created from this template, you can also select **Code → Codespaces → Create codespace on main**.
 
-The extension supports authoring; building the IG still requires the tools and steps below.
+The extension supports authoring. GitHub Actions installs the build tools automatically; the local tool installation below is only needed if you choose to build on your own machine.
 
 ## Local development
 
