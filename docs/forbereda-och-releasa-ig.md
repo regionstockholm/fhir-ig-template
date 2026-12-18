@@ -27,16 +27,18 @@ En ändring i själva mallen kopieras inte automatiskt till redan skapade IG-rep
 9. Slå på GitHub Actions skrivbehörighet för repot och aktivera GitHub Pages från `gh-pages` / `(root)` efter första lyckade branchbygget.
 10. Skapa branchen `develop` från `main` om ni följer den rekommenderade branchmodellen.
 
-Anropen till delade workflows och releaseflödets setup-action använder `@v1`. Den versionstaggen måste finnas i `regionstockholm/fhir-ig-workflows` innan Actions-anropen kan köras. Den grafiska profilen pekar i nuläget på `main`; byt till en versionsreferens när en sådan finns.
+Anropen till delade workflows använder den rörliga major-taggen `@v1`, som pekar på den senaste testade patchversionen. Taggen flyttas först efter att workflow-ändringen har testats. Den grafiska profilen pekar i nuläget på `main`; byt till en versionsreferens när en sådan finns.
 
 ## Vardagligt arbetsflöde
 
 1. Skapa en feature-branch från `develop` och pusha ändringar.
 2. `validate.yml` kör SUSHI. `publish.yml` bygger guiden och publicerar branchbygget till IG-repots egna GitHub Pages.
-3. Öppna en pull request. `pr-qa.yml` bygger IG:n och lämnar en QA-sammanfattning som kommentar. Läs rapporten; jobbets status ensam ersätter inte granskningen.
+3. Öppna en pull request. `pr-qa.yml` bygger IG:n med terminologivalidering mot FHIR R4 och lämnar en QA-sammanfattning som kommentar. Fel gör även workflow-jobbet rött; granska rapporten och hantera nya varningar.
 4. Merga först när ändringen, QA-resultatet och eventuella nya varningar har granskats. När en branch tas bort rensar `cleanup.yml` dess Pages-katalog.
 
 Branchbyggen publiceras bara på IG-repots egna Pages, normalt `https://regionstockholm.github.io/<repo>/` för `main` och under `branches/` för övriga brancher. De publiceras inte till `pub`.
+
+Allt detta kan göras i GitHub-webbredigeraren eller Codespaces. Actions installerar SUSHI och IG Publisher; en lokal SUSHI-installation krävs inte. För en annan FHIR-version ska motsvarande terminology server anges i workflow-anropen.
 
 ## Inför varje release
 

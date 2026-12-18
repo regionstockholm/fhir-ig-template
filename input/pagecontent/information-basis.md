@@ -4,7 +4,7 @@ Denna sida beskriver informationsunderlaget som denna Implementation Guide bygge
 
 | | |
 |---|---|
-| **Informationsspecifikation** | *[Namn på informationsspecifikationen]([länk till publicerat dokument])* |
+| **Informationsspecifikation** | *[Namn på informationsspecifikationen]* – *lägg till en länk när dokumentet är publicerat* |
 | **Version** | *[Version/datum för den informationsspecifikation som denna IG realiserar]* |
 
 **Länkar:**

@@ -1,6 +1,6 @@
 Instance: ExamplePatientExample
 InstanceOf: ExamplePatient
-Title: "Example Patient"
+Title: "Example Patient Example"
 Description: "A minimal example instance conforming to ExamplePatient."
 Usage: #example
 
