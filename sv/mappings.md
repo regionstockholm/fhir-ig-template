@@ -20,7 +20,7 @@ Denna sida dokumenterar vilka delar av informationsunderlaget (se [Informationsu
 
 ### Syfte med mappningarna
 
-**Förklara rollen för dessa mappningar. Exempel: “Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation.”**
+**Förklara rollen för dessa mappningar. Exempel: "Mappningarna nedan spårar varje element i informationsmodellen till det FHIR-profilelement som bär den informationen. Detta gör det möjligt att verifiera täckning och vägleder implementatörer som behöver förstå sambandet mellan verksamhetskrav och deras tekniska representation."**
 
 -------
 
@@ -32,8 +32,8 @@ Denna sida dokumenterar vilka delar av informationsunderlaget (se [Informationsu
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| **[Elementnamn]** | **1..1** | **[Profil.element](StructureDefinition-[Profil].md)** | **Noteringar om mappningen, t.ex. värdemängdsbegränsningar eller transformationsregler.** |
-| **[Elementnamn]** | **0..*** | **[Profil.element](StructureDefinition-[Profil].md)** |   |
+| **[Elementnamn]** | **1..1** | **[Profil.element]** | **Noteringar om mappningen, t.ex. värdemängdsbegränsningar eller transformationsregler.** |
+| **[Elementnamn]** | **0..*** | **[Profil.element]** |   |
 
 -------
 

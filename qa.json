@@ -6,15 +6,15 @@
   "status" : "draft",
   "package-id" : "regionstockholm.example.template",
   "ig-ver" : "0.1.0",
-  "date" : "Wed, 16 Dec, 2026 16:05:16 +0000",
-  "dateISO8601" : "2026-12-16T16:05:16+00:00",
-  "errs" : 5,
-  "warnings" : 1,
+  "date" : "Fri, 18 Dec, 2026 12:22:49 +0000",
+  "dateISO8601" : "2026-12-18T12:22:49+00:00",
+  "errs" : 0,
+  "warnings" : 0,
   "hints" : 5,
-  "broken-links" : 3,
-  "suppressed-hints" : 1,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
   "suppressed-warnings" : 4,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 999489168
+  "maxMemory" : 857951384
 }

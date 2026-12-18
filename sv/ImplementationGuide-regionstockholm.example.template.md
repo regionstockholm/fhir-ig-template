@@ -14,7 +14,7 @@
   "name" : "RegionStockholmFHIRIGTemplate",
   "title" : "Region Stockholm FHIR Implementation Guide Template",
   "status" : "draft",
-  "date" : "2026-12-16T16:05:16+00:00",
+  "date" : "2026-12-18T12:22:49+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -57,7 +57,7 @@
   "definition" : {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.0"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -417,149 +417,85 @@
       "reference" : {
         "reference" : "Patient/ExamplePatientExample"
       },
-      "name" : "Example Patient",
+      "name" : "Example Patient Example",
       "description" : "A minimal example instance conforming to ExamplePatient.",
       "exampleCanonical" : "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient"
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Hem",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "introduction.html"
-        }],
         "nameUrl" : "introduction.html",
         "title" : "Inledning",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "information-basis.html"
-        }],
         "nameUrl" : "information-basis.html",
         "title" : "Informationsunderlag",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "use-cases.html"
-        }],
         "nameUrl" : "use-cases.html",
         "title" : "Användningsfall",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "roles-and-responsibilities.html"
-        }],
         "nameUrl" : "roles-and-responsibilities.html",
         "title" : "Roller och ansvar",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "mappings.html"
-        }],
         "nameUrl" : "mappings.html",
         "title" : "Mappning till profiler",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "rest-interactions.html"
-        }],
         "nameUrl" : "rest-interactions.html",
         "title" : "REST-interaktioner och sökparametrar",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "expected-responses.html"
-        }],
         "nameUrl" : "expected-responses.html",
         "title" : "Förväntade svar",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capabilitystatement.html"
-        }],
         "nameUrl" : "capabilitystatement.html",
         "title" : "CapabilityStatement",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "error-handling.html"
-        }],
         "nameUrl" : "error-handling.html",
         "title" : "Felhantering",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security.html"
-        }],
         "nameUrl" : "security.html",
         "title" : "Säkerhet och behörighet",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "testing.html"
-        }],
         "nameUrl" : "testing.html",
         "title" : "Testning och validering",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "about.html"
-        }],
         "nameUrl" : "about.html",
         "title" : "Om",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Nedladdningar",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versionshistorik",
         "generation" : "markdown"

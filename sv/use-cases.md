@@ -6,7 +6,7 @@
 
 ### [Användningsfallets namn]
 
-**Beskriv användningsfallet. Exempel: “En vårdgivare behöver hämta en patients fasta kontakter för att avgöra vem som ska kontaktas vid en vårdhändelse.”**
+**Beskriv användningsfallet. Exempel: "En vårdgivare behöver hämta en patients fasta kontakter för att avgöra vem som ska kontaktas vid en vårdhändelse."**
 
 -------
 

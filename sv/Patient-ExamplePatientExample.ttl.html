@@ -10,7 +10,7 @@
 <html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Example Patient - TTL Representation - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
+    <title>Example Patient Example - TTL Representation - Region Stockholm FHIR Implementation Guide Template v0.1.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -147,7 +147,7 @@
     <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Sammanfattning av artefakter</b></a></li><li><b>Example Patient</b></li>
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Sammanfattning av artefakter</b></a></li><li><b>Example Patient Example</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -210,7 +210,7 @@
 
 
 
-<h2 id="root">: Example Patient</h2>
+<h2 id="root">: Example Patient Example</h2>
 
 
 <p><a href="Patient-ExamplePatientExample.ttl" no-download="true">Rå ttl</a> | <a href="Patient-ExamplePatientExample.ttl" download>Ladda ner</a></p>
@@ -230,16 +230,16 @@
 
 &lt;http://hl7.org/fhir/Patient/ExamplePatientExample&gt; a fhir:Patient ;
   <a href="http://hl7.org/fhir/R4/rdf.html#tree-root">fhir:nodeRole</a> fhir:treeRoot ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Patient.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ExamplePatientExample&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Patient.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ExamplePatientExample&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Patient.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;sv&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Patient.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;sv&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Genererad berättande text: Patient ExamplePatientExample&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;ExamplePatientExample\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcExamplePatientExample\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profil: &lt;a href=\&quot;StructureDefinition-ExamplePatient.html\&quot;&gt;Example Patient&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org/identifier/patient-id#example-123)&lt;/p&gt;&lt;hr/&gt;&lt;/div&gt;&quot;
   ] ;
@@ -300,8 +300,8 @@
           IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
           Paket regionstockholm.example.template#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Genererad 
-  <span title="2026-12-16 16:05:00 +0000">
-    2026-12-16
+  <span title="2026-12-18 12:22:00 +0000">
+    2026-12-18
   </span>
 
           <br/>

@@ -13,8 +13,8 @@
 
 | | |
 | :--- | :--- |
-| **[Rollens namn]** | **Ange förväntningen, t.ex. “SHALL kunna producera en [Resurs] som uppfyller [Profil].”** |
-| **[Rollens namn]** | **Ange förväntningen, t.ex. “SHALL kunna konsumera och bearbeta en [Resurs] som uppfyller [Profil].”** |
+| **[Rollens namn]** | **Ange förväntningen, t.ex. "SHALL kunna producera en [Resurs] som uppfyller [Profil]."** |
+| **[Rollens namn]** | **Ange förväntningen, t.ex. "SHALL kunna konsumera och bearbeta en [Resurs] som uppfyller [Profil]."** |
 
 Fr.o.m. FHIR R5 kan `CapabilityStatement` uttrycka denna typ av förväntningar formellt via elementet `obligations`. Om denna IG definierar formella CapabilityStatements, se [CapabilityStatement](capabilitystatement.md) under Implementering.
 

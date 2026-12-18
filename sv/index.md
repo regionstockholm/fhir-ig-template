@@ -4,7 +4,7 @@
 
 ### [Domännamn]
 
-**Ange ett namn som ringar in det avgränsade område som denna IG realiserar, t.ex. “Fasta kontakter” eller “Öppenvårdsemiss”.**
+**Ange ett namn som ringar in det avgränsade område som denna IG realiserar, t.ex. "Fasta kontakter" eller "Öppenvårdsemiss".**
 
 **Välj ett kort, stabilt och beskrivande namn som speglar informationsmängden eller API:ets syfte, snarare än projekt-, organisations- eller versionsnamn. Bestäm canonical-URL:en tillsammans med den som förvaltar publiceringen. För publicering via Region Stockholms `pub`-repo används normalt `https://pub.regionstockholm.se/fhir/implementationguide/<namn>`. Canonical-URL:en ska inte innehålla versionsnummer. Använd samma namn i paket-id, repository, canonical-URL och dokumentation där det är lämpligt.**
 

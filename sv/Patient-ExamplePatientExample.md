@@ -1,6 +1,6 @@
-# Example Patient - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# Example Patient Example - Region Stockholm FHIR Implementation Guide Template v0.1.0
 
-## Exempel Patient: Example Patient
+## Exempel Patient: Example Patient Example
 
 Profil: [Example Patient](StructureDefinition-ExamplePatient.md)
 

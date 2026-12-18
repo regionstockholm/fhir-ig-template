@@ -1,29 +1,24 @@
 RegionStockholmFHIRIGTemplate : Validation Results
 =========================================
 
-err = 5, warn = 1, info = 5, broken links = 3
+err = 0, warn = 4, info = 5, broken links = 0
 $--
 Generated $--. FHIR version $-- for regionstockholm.example.template#$-- (canonical = https://pub.regionstockholm.se/fhir/implementationguide/template)
- Build Errors : 4 / 0 / 0
- /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template : 4 / 1 / 3
+ Build Errors : 0 / 4 / 0
+ /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template : 0 / 0 / 3
  /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1
  /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/StructureDefinition-ExamplePatient : 0 / 0 / 4
 </table>
 
 == n/a ==
-ERROR: There are multiple resources with the same title [Example Patient].  This is not allowed because it produces duplicate entries in the table of contents.
-ERROR: sv/information-basis.html#/html/body/div/div/div/div/div/table/tbody/tr/td/em/a at Line 200, column 16: The link '[länk till publicerat dokument]' for "Namn på informationsspecifikationen" cannot be resolved
-ERROR: sv/mappings.html#/html/body/div/div/div/div/div/table/tbody/tr/td/em/a at Line 237, column 16: The link 'StructureDefinition-[Profil].html' for "Profil.element" cannot be resolved
-ERROR: sv/mappings.html#/html/body/div/div/div/div/div/table/tbody/tr/td/em/a at Line 243, column 16: The link 'StructureDefinition-[Profil].html' for "Profil.element" cannot be resolved
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
 
 
 == fsh-generated/resources/ImplementationGuide-regionstockholm.example.template.json ==
-WARNING: /home/runner/work/fhir-ig-template/fhir-ig-template/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template: Unknown Parameters: [path-image-source=input/images-source, path-image-source=template/images-source]
 INFORMATION: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-ERROR: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.definition.extension[9].extension[0].value.ofType(code): System-URI:n kunde inte bestämmas för koden 'path-image-source' i ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
-ERROR: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.definition.extension[9].extension[0].value.ofType(code): Det angivna värdet ('path-image-source') hittades inte i värdemängden 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), och en kod krävs från denna värdemängd  (error message = Den angivna koden '#path-image-source' hittades inte i värdemängden 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; System-URI:n kunde inte bestämmas för koden 'path-image-source' i ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
-ERROR: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): System-URI:n kunde inte bestämmas för koden 'path-image-source' i ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
-ERROR: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.definition.extension[10].extension[0].value.ofType(code): Det angivna värdet ('path-image-source') hittades inte i värdemängden 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), och en kod krävs från denna värdemängd  (error message = Den angivna koden '#path-image-source' hittades inte i värdemängden 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; System-URI:n kunde inte bestämmas för koden 'path-image-source' i ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
 INFORMATION: Resource: The resource ImplementationGuide/regionstockholm.example.template could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
